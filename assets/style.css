@@ -1,0 +1,63 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#1d2b24;background:#fafaf7;line-height:1.5}
+a{color:#1f4e3d}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.top{background:#fff;border-bottom:1px solid #e3e6e1;position:sticky;top:0;z-index:50}
+.bar{background:#1f4e3d;color:#f2f5f0;font-size:13px;text-align:center;padding:6px 10px}
+.head{display:flex;align-items:center;gap:24px;padding:14px 20px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;text-decoration:none;color:#1f4e3d;white-space:nowrap}
+.search{flex:1;display:flex}
+.search input{flex:1;padding:10px 14px;border:1px solid #c9d0c8;border-radius:6px 0 0 6px;font-size:15px}
+.search button{border:0;background:#f2c14e;padding:0 18px;border-radius:0 6px 6px 0;font-weight:700;cursor:pointer}
+.cart{text-decoration:none;font-size:18px;white-space:nowrap}
+.nav{display:flex;gap:26px;padding:8px 20px 12px;font-weight:600}
+.nav a{text-decoration:none;color:#33433b}
+.nav a:hover{color:#1f4e3d;text-decoration:underline}
+main{padding-top:18px;padding-bottom:40px;min-height:60vh}
+.crumbs{font-size:13px;color:#6b7a72;margin-bottom:14px}
+.hero{background:linear-gradient(120deg,#1f4e3d,#3c7a5f);color:#fff;border-radius:12px;padding:56px 44px;margin-bottom:28px}
+.hero h1{margin:0 0 10px;font-size:34px;max-width:620px}
+.btn{display:inline-block;background:#f2c14e;color:#1d2b24;border:0;border-radius:6px;padding:12px 22px;font-weight:700;text-decoration:none;cursor:pointer;font-size:15px}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-bottom:28px}
+.cat{display:flex;flex-direction:column;gap:4px;background:#fff;border:1px solid #e3e6e1;border-radius:10px;padding:18px;text-decoration:none;color:inherit}
+.cat span{font-size:14px;color:#5b6a62}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e3e6e1;border-radius:10px;padding:14px}
+.card img{width:100%;height:auto;border-radius:6px;background:#f1f3f1}
+.card h3{font-size:15px;margin:4px 0 8px}
+.card h3 a{text-decoration:none;color:inherit}
+.brand{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:#6b7a72;font-weight:700;text-decoration:none}
+.price{font-weight:800;font-size:17px}
+.price s{color:#8a958f;font-weight:400;font-size:.8em;margin-right:6px}
+.price.big{font-size:30px;margin-top:10px}
+.lead{color:#4d5c54}
+.toolbar{display:flex;gap:10px;align-items:center;font-size:14px;color:#5b6a62;margin:10px 0 18px}
+.product{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:start}
+.gallery .main{width:100%;height:auto;border-radius:10px;border:1px solid #e3e6e1;background:#fff}
+.thumbs{display:flex;gap:10px;margin-top:10px}
+.thumbs img{border:1px solid #d5dad4;border-radius:6px;cursor:pointer;background:#fff}
+.buy h1{font-size:28px;margin:6px 0}
+.meta,.vat{font-size:13px;color:#6b7a72}
+.stock{color:#2e7d32;font-weight:600;margin:14px 0}
+.variants{display:block;margin-top:12px}
+.qty{display:flex;gap:10px}
+.qty input{width:70px;padding:10px;border:1px solid #c9d0c8;border-radius:6px}
+.usp{padding-left:18px;color:#3f4e46;font-size:14px}
+.seal-slot{margin-top:18px}
+.details{background:#fff;border:1px solid #e3e6e1;border-radius:10px;padding:8px 24px 18px;margin:30px 0}
+.details table{border-collapse:collapse;width:100%}
+.details th,.details td{text-align:left;padding:8px;border-bottom:1px solid #eef0ed}
+.details th{width:220px;color:#5b6a62;font-weight:600}
+.foot{background:#16352a;color:#d9e3dc;padding:30px 0 14px}
+.foot a{color:#f2c14e}
+.foot .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.foot .small{font-size:12px;color:#93a69a;margin-top:18px}
+@media (max-width:760px){
+  .head{flex-wrap:wrap;gap:12px}
+  .search{order:3;flex-basis:100%}
+  .nav{overflow-x:auto;gap:18px}
+  .hero{padding:32px 22px}
+  .hero h1{font-size:26px}
+  .product{grid-template-columns:1fr;gap:20px}
+  .foot .cols{grid-template-columns:1fr}
+}
