@@ -10,7 +10,7 @@ export const environments = {
 };
 
 export const config = {
-  env: 'dev',
+  env: 'stage',
   siteUrl: 'https://odolha.github.io',
   language: 'de',
   // the static JSON-LD block of the integrator head snippet (frontend-app badge-integrator/script/snippet.ts)

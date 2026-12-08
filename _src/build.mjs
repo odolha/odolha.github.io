@@ -34,7 +34,7 @@ const authorizedByHead = () => {
   }
   const block = {
     '@context': 'https://schema.org',
-    '@type': 'OnlineStore',
+    // untyped, as snippet.ts writes it: the shop's own Organization markup stays the only organization
     '@id': `${certificateUrl}#shop`,
     url: config.siteUrl,
     subjectOf: {

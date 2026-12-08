@@ -15,3 +15,6 @@ Build: `node _src/build.mjs`, then commit and push. Pages takes a minute or two 
 The retailer behind it on dev is "Seal Test Shop GmbH" (website https://odolha.github.io), partnered with the test
 brands Nordhammer, Gartenglück and Lumivolt. Seal placement (the integrator installation) is stored with the
 retailer's badge configuration, not here.
+
+On stage the retailer is "odolha" (company 14), partnered with Lego and OviBrand, with sidebar seals (desktop and
+mobile, middle right) as its integrator installation.
