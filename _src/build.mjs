@@ -48,7 +48,7 @@ const authorizedByHead = () => {
 };
 
 const authorizedByFooter = () => config.footerLink
-  ? `<a href="${certificateUrl}" rel="nofollow" data-authorizedby-certificate-link>Autorisierter Händler - Zertifikat prüfen</a>`
+  ? `<a href="${certificateUrl}" rel="nofollow" data-authorizedby-certificate-link>Markenautorisierungen prüfen</a>`
   : '';
 
 // ---- images ----

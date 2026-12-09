@@ -2,11 +2,12 @@
 // Change, run `node _src/build.mjs`, commit and push (GitHub Pages needs a minute or two).
 
 export const environments = {
-  // certificateSite: where the badge links its certificates when loaded from that environment's entry script
+  // certificateSite: where that environment's certificate pages are canonical (the badge's @ids use it; its links
+  // on authorizedpartner.com redirect there) - the static JSON-LD and the footer link must use the same host
   // ("app." -> "www.", see UrlService.init in frontend-badge) - the static JSON-LD must use the same host
-  dev: { entry: 'https://app.dev.authorizedpartner.com/badge-integrator/entry/main.js', certificateSite: 'https://www.dev.authorizedpartner.com' },
-  stage: { entry: 'https://app.stage.authorizedpartner.com/badge-integrator/entry/main.js', certificateSite: 'https://www.stage.authorizedpartner.com' },
-  prod: { entry: 'https://app.authorizedpartner.com/badge-integrator/entry/main.js', certificateSite: 'https://www.authorizedpartner.com' },
+  dev: { entry: 'https://app.dev.authorizedpartner.com/badge-integrator/entry/main.js', certificateSite: 'https://www.dev.authorized.by' },
+  stage: { entry: 'https://app.stage.authorizedpartner.com/badge-integrator/entry/main.js', certificateSite: 'https://www.stage.authorized.by' },
+  prod: { entry: 'https://app.authorizedpartner.com/badge-integrator/entry/main.js', certificateSite: 'https://www.authorized.by' },
 };
 
 export const config = {
