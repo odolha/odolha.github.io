@@ -17,6 +17,8 @@ export const brands = {
   gartenglueck: { name: 'Gartenglück', color: '#2e7d32', symbol: '✿', authorized: true },
   lumivolt: { name: 'Lumivolt', color: '#ffa000', symbol: '⚡', authorized: true },
   werkhaus: { name: 'Werkhaus', color: '#546e7a', symbol: '■', authorized: false },
+  // on stage: the brand "lapp", a partner that made the shop a PREMIUM partner (content seal on its product pages)
+  lapp: { name: 'LAPP', color: '#f39200', symbol: '⌁', authorized: true },
 };
 
 export const categories = [
@@ -59,6 +61,9 @@ export const products = [
   { slug: 'kopflampe-akku', category: 'beleuchtung', brand: 'lumivolt', name: 'Akku-Kopflampe 400 lm', price: 27.5, gtin: '400638332003', markup: 'none', icon: 'headlamp',
     text: 'Leichte Stirnlampe mit Rotlicht, Bewegungssensor und USB-C-Ladung.',
     specs: { Lichtstrom: '400 lm', Laufzeit: 'bis 30 h', Laden: 'USB-C' } },
+  { slug: 'verlaengerungskabel-10m', category: 'werkzeug', brand: 'lapp', name: 'Verlängerungskabel H07RN-F 3G1,5, 10 m', price: 34.9, gtin: '400638352001', markup: 'jsonld', icon: 'cable',
+    text: 'Robustes Gummischlauchkabel für Werkstatt und Baustelle, öl- und witterungsbeständig, mit Schutzkontakt-Stecker und -Kupplung.',
+    specs: { Leitung: 'H07RN-F 3G1,5', Länge: '10 m', Schutzart: 'IP44', Temperatur: '-25 bis +60 °C' } },
   { slug: 'schraubzwinge-set', category: 'werkzeug', brand: 'werkhaus', name: 'Schraubzwingen-Set 4-teilig', price: 29.9, gtin: '400638342001', markup: 'jsonld', icon: 'clamp',
     text: 'Vier Zwingen mit 150 und 300 mm Spannweite. Marke ohne Autorisierung - zum Vergleich.',
     specs: { Spannweite: '150 / 300 mm', Anzahl: '4' } },

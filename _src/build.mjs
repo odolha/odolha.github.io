@@ -28,6 +28,9 @@ const certificateUrl = `${env.certificateSite}/certificate/${config.language}/au
 // ---- authorized.by integration (same output as frontend-app's snippet.ts, but for the configured environment) ----
 
 const authorizedByHead = () => {
+  if (!config.integration) {
+    return '';
+  }
   const entry = `<script type="application/javascript" data-authorizedby-entry src="${env.entry}"></script>`;
   if (!config.staticJsonLd) {
     return entry;
@@ -47,7 +50,7 @@ const authorizedByHead = () => {
   return `<!-- authorized.by | head snippet -->\n<script type="application/ld+json">\n${json(block)}\n</script>\n${entry}`;
 };
 
-const authorizedByFooter = () => config.footerLink
+const authorizedByFooter = () => config.integration && config.footerLink
   ? `<a href="${certificateUrl}" rel="nofollow" data-authorizedby-certificate-link>Markenautorisierungen prüfen</a>`
   : '';
 

@@ -16,5 +16,6 @@ The retailer behind it on dev is "Seal Test Shop GmbH" (website https://odolha.g
 brands Nordhammer, Gartenglück and Lumivolt. Seal placement (the integrator installation) is stored with the
 retailer's badge configuration, not here.
 
-On stage the retailer is "odolha" (company 14), partnered with Lego and OviBrand, with sidebar seals (desktop and
-mobile, middle right) as its integrator installation.
+On stage the retailer is "odolha" (company 14), partnered with Lego, OviBrand and "lapp" - LAPP, which made the shop a
+PREMIUM partner, so the content seal shows on the LAPP cable's product page. `integration: false` in `config.mjs` builds
+the shop without any authorized.by code, as a shop that has not added it yet.
