@@ -15,7 +15,7 @@ export const config = {
   siteUrl: 'https://odolha.github.io',
   language: 'de',
   // the authorized.by code at all (head snippet and footer link) - false: a shop that has not added it yet
-  integration: true,
+  integration: false,
   // the static JSON-LD block of the integrator head snippet (frontend-app badge-integrator/script/snippet.ts)
   staticJsonLd: true,
   // the optional footer link to the shop certificate
